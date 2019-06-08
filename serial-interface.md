@@ -46,8 +46,9 @@ It is quite simple, basically there are 2 modes:
 * write
 
 ### read
-# variable = "ID" "register +1 !!!!!"
-if you want to read out a register of a certain module (LU=130/WP=140) you have to write a <value> to the serial bus which consists of the module code (130 or 140) and the related `<number for the register> + 1`  + **+1** ->  this is very, very important, else it would be a write operation without value and might overwrite registers or lead to malfunction!
+
+If you want to read out a register of a certain module (LU=130/WP=140) you have to write a <value> to the serial bus which consists of the module code (130 or 140) and the related `<number for the register> + 1`
+**+1** ->  this is very, very important, else it would be a write operation without value and might overwrite registers or lead to malfunction!
 
 so in case of readout inhouse temperature which is register number "200" of the "LU" module you have to write a value of "130 201" into the bus.
 
