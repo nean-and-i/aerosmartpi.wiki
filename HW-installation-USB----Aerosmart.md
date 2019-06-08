@@ -1,2 +1,2 @@
 ## USB serial connector
-![](aerosmartpi-install02.jpg)
+![](https://github.com/nean-and-i/aerosmartpi/blob/master/aerosmartpi-install01.jpg)
