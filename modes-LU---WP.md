@@ -11,7 +11,8 @@ The script covers readout for both LU (ventilation == Lüftung) & WP (heatpump =
 `WP ID = 140`
 
 
-In case your aerosmart device just support LU, you just need to comment put or remove the Register lines in the beginning of the script that mention WP
+In case your aerosmart device just support LU, you just need to comment out (disable) or remove the Register lines in the beginning of the script that mention WP.
+(Of course one can refactoring the code and implement it in a more convenient way eg. via switch, or consider to user areosmartty.py instead)
 
 
 ```python
