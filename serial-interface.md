@@ -45,8 +45,6 @@ It is quite simple, basically there are 2 modes:
 * read
 * write
 
-### read
-
 If you want to read out a register of a certain module (LU=130/WP=140) you have to write a <value> to the serial bus which consists of the module code (130 or 140) and the related `<number for the register> + 1`
 
 **+1** ->  this is very, very important, else it would be a write operation without value and might overwrite registers or lead to malfunction!
@@ -76,3 +74,18 @@ here you can see you will get back following
 ```
 
 `25736` is the temperature value and needs to be divided by 1.000 to get the human readable value `25,73C`
+
+
+
+### pyserial
+manual readout via pyserial:
+
+on pyserial enter "130 201" and you'll get back the values from the device as shown below:
+
+```bash
+root@aerosmartpi:~# miniterm.py -p /dev/ttyUSB0 -b 115200
+--- Miniterm on /dev/ttyUSB0: 115200,8,N,1 ---
+--- Quit: Ctrl+]  |  Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+130 201 25789
+130 201 25789
+```
