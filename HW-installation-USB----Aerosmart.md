@@ -1,4 +1,4 @@
-## Raspbery Pi in the aerosmart
+## Raspberry Pi in the aerosmart
 ![](https://github.com/nean-and-i/aerosmartpi/blob/master/aerosmartpi-install01.jpg)
 
 ## USB serial connector on the motherboard
