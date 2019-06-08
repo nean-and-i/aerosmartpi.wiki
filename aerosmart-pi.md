@@ -36,21 +36,6 @@ Raspberry Pi based monitoring solution for Aerosmart devices of Drexel und Weiss
 ## Kitlist
 - Raspberry Pi2 
 - USB cable: USB-A -> USB-B(90°connector!)  
- 
-
-
-## Screenshots
-
-![](/images/AerosmartPI.png)
-
-![](/images/AerosmartPI_dly.png)
-
-![](/images/AerosmartPI_fhem_a.png)
-
-![](/images/AerosmartPI_fhem_b.png)
-
-![](/images/AerosmartPI_fhem_c.png)
-
 
 
 
